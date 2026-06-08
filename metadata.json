@@ -1,0 +1,8 @@
+{
+  "name": "Candy Learn",
+  "description": "A delightful gamified learning platform with colorful mechanics, quizzes, leaderboards, and an AI Tutor Mascot.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
